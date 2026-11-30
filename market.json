@@ -1,12 +1,12 @@
 {
   "schema": 2,
-  "generatedAt": "2026-11-29T11:35:21.834Z",
+  "generatedAt": "2026-11-30T13:00:16.092Z",
   "entries": [
     {
       "id": "shangxueink/playmusic",
       "owner": "shangxueink",
       "name": "playmusic",
-      "version": "2.0.0-beta.5",
+      "version": "2.0.0-beta.7",
       "displayName": "语音点歌",
       "description": "点歌：搜哔哩哔哩/网易云的原唱，按匹配度挑最优一首，下载后抽成 mp3 当语音条发到当前会话。不需要任何 Cookie",
       "panel": "./dist/panel.js",
@@ -25,9 +25,9 @@
       "license": "MIT",
       "author": "shangxueink",
       "artifact": {
-        "url": "https://github.com/shangxueink/dsh-aurabot-qq-market-dev-plugins/releases/download/playmusic-v2.0.0-beta.5/playmusic-v2.0.0-beta.5.zip",
-        "sha256": "2db5926e0e179d7af430fcadbecf4f15e474fd251f1b5c352f11d8e29eb18722",
-        "size": 20373
+        "url": "https://github.com/shangxueink/dsh-aurabot-qq-market-dev-plugins/releases/download/playmusic-v2.0.0-beta.7/playmusic-v2.0.0-beta.7.zip",
+        "sha256": "5843a2eef2a802f06baad2ade5ae744938f9f324b365e43af091a7e582b43e03",
+        "size": 20687
       },
       "source": "https://github.com/shangxueink/dsh-aurabot-qq-market-dev-plugins/blob/main/modules/playmusic/package.json",
       "verified": false
@@ -36,7 +36,7 @@
       "id": "shangxueink/tell-owner",
       "owner": "shangxueink",
       "name": "tell-owner",
-      "version": "2.0.0-beta.4",
+      "version": "2.0.0-beta.5",
       "displayName": "转告主人反馈",
       "description": "群里/私聊有人托话，记成工单送达主人；主人处理完，机器人自己找对工单回群引用原消息告诉本人",
       "panel": "./dist/panel.js",
@@ -56,9 +56,9 @@
       "license": "MIT",
       "author": "shangxueink",
       "artifact": {
-        "url": "https://github.com/shangxueink/dsh-aurabot-qq-market-dev-plugins/releases/download/tell-owner-v2.0.0-beta.4/tell-owner-v2.0.0-beta.4.zip",
-        "sha256": "6578c9628c1a88343e9f74494d58128b08ac232d62801fa564d1d2d1b4459058",
-        "size": 11950
+        "url": "https://github.com/shangxueink/dsh-aurabot-qq-market-dev-plugins/releases/download/tell-owner-v2.0.0-beta.5/tell-owner-v2.0.0-beta.5.zip",
+        "sha256": "41402193b14ac1062d0b63095d0e4a36dc3be30dc1cae1236bfc9a0bbfc71a99",
+        "size": 11594
       },
       "source": "https://github.com/shangxueink/dsh-aurabot-qq-market-dev-plugins/blob/main/modules/tell-owner/package.json",
       "verified": false
